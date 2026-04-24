@@ -1,7 +1,7 @@
 // VibeSection.jsx
 import { Link } from "react-router-dom";
-import img_1 from "../assets/images/vibe-img-1.png"
-import img_2 from "../assets/images/vibe-img-2.png"
+import img_1 from "../assets/images/vibe-img-1.png";
+import img_2 from "../assets/images/vibe-img-2.png";
 
 export default function Vibe() {
   return (
@@ -19,7 +19,12 @@ export default function Vibe() {
       >
 
         {/* ─── LEFT: Content Block ─── */}
-        <div className="flex flex-col max-w-[520px] md:max-w-full">
+        <div
+          className="flex flex-col max-w-[520px] md:max-w-full"
+          data-aos="fade-right"
+          data-aos-duration="900"
+          data-aos-delay="100"
+        >
 
           {/* Heading */}
           <h2
@@ -62,37 +67,38 @@ export default function Vibe() {
 
           {/* Image 1 */}
           <div
-            className="aspect-square
-      overflow-hidden shrink-0
-    "
+            className="aspect-square overflow-hidden shrink-0"
+            data-aos="fade-left"
+            data-aos-duration="900"
+            data-aos-delay="200"
           >
             <img
               src={img_1}
               alt="DJ at Local Heights"
               className="
-        w-70 object-cover
-         transition-all duration-[400ms] ease-in-out
-        hover:grayscale-0 hover:scale-[1.03]
-      "
+                w-70 object-cover
+                transition-all duration-[400ms] ease-in-out
+                hover:grayscale-0 hover:scale-[1.03]
+              "
               draggable={false}
             />
           </div>
 
           {/* Image 2 */}
           <div
-            className=" aspect-square
-      mt-6
-      overflow-hidden bg-[#111111] shrink-0
-    "
+            className="aspect-square mt-6 overflow-hidden bg-[#111111] shrink-0"
+            data-aos="fade-left"
+            data-aos-duration="900"
+            data-aos-delay="350"
           >
             <img
               src={img_2}
               alt="Cocktails at Local Heights"
               className="
-        w-70 object-cover
-         transition-all duration-[400ms] ease-in-out
-        hover:grayscale-0 hover:scale-[1.03]
-      "
+                w-70 object-cover
+                transition-all duration-[400ms] ease-in-out
+                hover:grayscale-0 hover:scale-[1.03]
+              "
               draggable={false}
             />
           </div>

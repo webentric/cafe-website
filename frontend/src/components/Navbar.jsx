@@ -64,7 +64,7 @@ export default function Navbar() {
                     <div className="flex items-center gap-4">
                         {/* Reserve Table Button */}
                         <NavLink
-                            to="/reserve"
+                            to="/contact"
                             className={({ isActive }) =>
                                 `hidden md:inline-block text-[12px] font-medium tracking-[0.12em] uppercase px-5 py-[10px] border transition-all duration-300 ease-in-out ${isActive
                                     ? "bg-[#D6A37C] text-black border-[#D6A37C]"

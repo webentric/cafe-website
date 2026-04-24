@@ -1,7 +1,7 @@
 // BookTable.jsx
 import { useState } from "react";
 
-const WHATSAPP_NUMBER = "919XXXXXXXXX"; // Replace with actual number
+const WHATSAPP_NUMBER = "919XXXXXXXXX";
 
 export default function BookTableForm() {
     const [form, setForm] = useState({
@@ -18,7 +18,6 @@ export default function BookTableForm() {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        // Handle form submission (API call, email, etc.)
         console.log("Reservation submitted:", form);
     };
 
@@ -37,15 +36,20 @@ export default function BookTableForm() {
         >
             <div
                 className="
-          w-full max-w-[1200px]
-          flex items-center justify-around gap-20
-          lg:flex-row lg:items-center
-          flex-col md:gap-12
-        "
+                    w-full max-w-[1200px]
+                    flex items-center justify-around gap-20
+                    lg:flex-row lg:items-center
+                    flex-col md:gap-12
+                "
             >
 
                 {/* ─── LEFT: Content Block ─── */}
-                <div className="flex flex-col gap-[18px] max-w-[500px] md:max-w-full">
+                <div
+                    className="flex flex-col gap-[18px] max-w-[500px] md:max-w-full"
+                    data-aos="fade-right"
+                    data-aos-duration="900"
+                    data-aos-delay="100"
+                >
 
                     {/* Heading */}
                     <h2
@@ -82,13 +86,17 @@ export default function BookTableForm() {
                 <form
                     onSubmit={handleSubmit}
                     className="
-            w-[120%] lg:w-100
-            flex flex-col gap-4
-            bg-[#0A0A0A]
-            border border-white/30
-            p-5 sm:p-5
-          "
+                        w-[120%] md:w-[100%] lg:w-100
+                        flex flex-col gap-4
+                        bg-[#0A0A0A]
+                        border border-white/30
+                        p-5 sm:p-5
+                    "
+                    data-aos="fade-left"
+                    data-aos-duration="900"
+                    data-aos-delay="200"
                 >
+
                     {/* Full Name */}
                     <input
                         type="text"
@@ -98,13 +106,13 @@ export default function BookTableForm() {
                         onChange={handleChange}
                         required
                         className="
-              w-full h-[44px] px-3
-              bg-[#000000] border border-white/[0.08]
-              text-white text-[12px] placeholder-white/30
-              outline-none
-              transition-colors duration-200
-              focus:border-[#D6A37C]
-            "
+                            w-full h-[44px] px-3
+                            bg-[#000000] border border-white/[0.08]
+                            text-white text-[12px] placeholder-white/30
+                            outline-none
+                            transition-colors duration-200
+                            focus:border-[#D6A37C]
+                        "
                     />
 
                     {/* Phone Number */}
@@ -118,13 +126,13 @@ export default function BookTableForm() {
                         pattern="[0-9+\-\s]*"
                         required
                         className="
-              w-full h-[44px] px-3
-              bg-[#000000] border border-white/[0.08]
-              text-white text-[12px] placeholder-white/30
-              outline-none
-              transition-colors duration-200
-              focus:border-[#D6A37C]
-            "
+                            w-full h-[44px] px-3
+                            bg-[#000000] border border-white/[0.08]
+                            text-white text-[12px] placeholder-white/30
+                            outline-none
+                            transition-colors duration-200
+                            focus:border-[#D6A37C]
+                        "
                     />
 
                     {/* Date & Time Row */}
@@ -137,14 +145,14 @@ export default function BookTableForm() {
                             onChange={handleChange}
                             required
                             className="
-                w-1/2 xs:w-full h-[44px] px-3
-                bg-[#000000] border border-white/[0.08]
-                text-white/60 text-[12px]
-                outline-none
-                transition-colors duration-200
-                focus:border-[#D6A37C]
-                [color-scheme:dark]
-              "
+                                w-1/2 xs:w-full h-[44px] px-3
+                                bg-[#000000] border border-white/[0.08]
+                                text-white/60 text-[12px]
+                                outline-none
+                                transition-colors duration-200
+                                focus:border-[#D6A37C]
+                                [color-scheme:dark]
+                            "
                         />
 
                         {/* Time */}
@@ -155,14 +163,14 @@ export default function BookTableForm() {
                             onChange={handleChange}
                             required
                             className="
-                w-1/2 xs:w-full h-[44px] px-3
-                bg-[#000000] border border-white/[0.08]
-                text-white/60 text-[12px]
-                outline-none
-                transition-colors duration-200
-                focus:border-[#D6A37C]
-                [color-scheme:dark]
-              "
+                                w-1/2 xs:w-full h-[44px] px-3
+                                bg-[#000000] border border-white/[0.08]
+                                text-white/60 text-[12px]
+                                outline-none
+                                transition-colors duration-200
+                                focus:border-[#D6A37C]
+                                [color-scheme:dark]
+                            "
                         />
                     </div>
 
@@ -174,14 +182,14 @@ export default function BookTableForm() {
                             onChange={handleChange}
                             required
                             className="
-                w-full h-[44px] px-3
-                bg-[#000000] border border-white/[0.08]
-                text-[12px]
-                outline-none appearance-none cursor-pointer
-                transition-colors duration-200
-                focus:border-[#D6A37C]
-                [color-scheme:dark]
-              "
+                                w-full h-[44px] px-3
+                                bg-[#000000] border border-white/[0.08]
+                                text-[12px]
+                                outline-none appearance-none cursor-pointer
+                                transition-colors duration-200
+                                focus:border-[#D6A37C]
+                                [color-scheme:dark]
+                            "
                             style={{ color: form.guests ? "#ffffff" : "rgba(255,255,255,0.3)" }}
                         >
                             <option value="" disabled hidden>Guests</option>
@@ -204,12 +212,12 @@ export default function BookTableForm() {
                     <button
                         type="submit"
                         className="
-              w-full h-[44px]
-              bg-[#D6A37C] hover:bg-[#c8926a]
-              text-black text-[12px] font-semibold tracking-[0.12em] uppercase
-              border-none cursor-pointer
-              transition-colors duration-300 ease-in-out
-            "
+                            w-full h-[44px]
+                            bg-[#D6A37C] hover:bg-[#c8926a]
+                            text-black text-[12px] font-semibold tracking-[0.12em] uppercase
+                            border-none cursor-pointer
+                            transition-colors duration-300 ease-in-out
+                        "
                     >
                         Reserve Now
                     </button>
@@ -219,15 +227,15 @@ export default function BookTableForm() {
                         type="button"
                         onClick={handleWhatsApp}
                         className="
-              w-full h-[44px]
-              bg-transparent
-              border border-white/40
-              text-white text-[12px] font-medium tracking-[0.12em] uppercase
-              cursor-pointer
-              transition-all duration-300 ease-in-out
-              hover:border-[#D6A37C] hover:text-[#D6A37C]
-              flex items-center justify-center gap-[10px]
-            "
+                            w-full h-[44px]
+                            bg-transparent
+                            border border-white/40
+                            text-white text-[12px] font-medium tracking-[0.12em] uppercase
+                            cursor-pointer
+                            transition-all duration-300 ease-in-out
+                            hover:border-[#D6A37C] hover:text-[#D6A37C]
+                            flex items-center justify-center gap-[10px]
+                        "
                     >
                         {/* WhatsApp Icon */}
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
